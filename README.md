@@ -1,4 +1,3 @@
-[readme_md (1).md](https://github.com/user-attachments/files/35751781/readme_md.1.md)
 # 🕹️ VOXCADE — Where Retro Lives Forever
 
 > **Open-Source Retro Web Arcade & Digital Game Store Platform**
