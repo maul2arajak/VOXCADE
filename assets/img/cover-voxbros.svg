@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" shape-rendering="crispEdges">
+  <!-- Sky & Sunset Bands (16-bit Famicom / SNES Dusk Palette) -->
+  <rect width="320" height="200" fill="#131629"/>
+  <rect y="28" width="320" height="24" fill="#181d36"/>
+  <rect y="52" width="320" height="28" fill="#1f2544"/>
+  <rect y="80" width="320" height="32" fill="#282f54"/>
+  <rect y="112" width="320" height="44" fill="#323863"/>
+
+  <!-- Pixel Stars -->
+  <g fill="#f5e9bf">
+    <rect x="24" y="16" width="2" height="2"/><rect x="68" y="10" width="2" height="2"/>
+    <rect x="114" y="22" width="2" height="2"/><rect x="164" y="12" width="4" height="2"/><rect x="165" y="11" width="2" height="4"/>
+    <rect x="218" y="18" width="2" height="2"/><rect x="272" y="14" width="2" height="2"/>
+    <rect x="296" y="28" width="2" height="2"/><rect x="44" y="38" width="2" height="2"/>
+  </g>
+
+  <!-- Pixel Clouds -->
+  <g fill="#454d7d">
+    <rect x="28" y="54" width="36" height="8"/><rect x="36" y="48" width="20" height="6"/>
+    <rect x="224" y="42" width="44" height="8"/><rect x="232" y="36" width="28" height="6"/>
+  </g>
+
+  <!-- Far Stepped Pixel Mountains -->
+  <g fill="#202645">
+    <rect x="16" y="136" width="88" height="20"/>
+    <rect x="28" y="120" width="64" height="16"/>
+    <rect x="40" y="106" width="40" height="14"/>
+    <rect x="52" y="96" width="16" height="10"/>
+    <rect x="184" y="132" width="112" height="24"/>
+    <rect x="200" y="114" width="80" height="18"/>
+    <rect x="216" y="98" width="48" height="16"/>
+    <rect x="232" y="86" width="16" height="12"/>
+  </g>
+
+  <!-- Floating Brick & Question Blocks -->
+  <g transform="translate(88, 72)">
+    <!-- Brick 1 -->
+    <rect x="0" y="0" width="20" height="20" fill="#111215"/>
+    <rect x="2" y="2" width="16" height="16" fill="#c85a32"/>
+    <rect x="2" y="2" width="16" height="2" fill="#e88358"/>
+    <rect x="2" y="9" width="16" height="2" fill="#702b16"/>
+    <rect x="9" y="2" width="2" height="7" fill="#702b16"/>
+    <rect x="14" y="11" width="2" height="7" fill="#702b16"/>
+    <!-- Question Block 1 -->
+    <rect x="20" y="0" width="20" height="20" fill="#111215"/>
+    <rect x="22" y="2" width="16" height="16" fill="#f5b700"/>
+    <rect x="22" y="2" width="16" height="2" fill="#ffe478"/>
+    <rect x="22" y="16" width="16" height="2" fill="#b87800"/>
+    <rect x="24" y="4" width="2" height="2" fill="#704800"/><rect x="34" y="4" width="2" height="2" fill="#704800"/>
+    <rect x="24" y="14" width="2" height="2" fill="#704800"/><rect x="34" y="14" width="2" height="2" fill="#704800"/>
+    <rect x="27" y="5" width="6" height="2" fill="#543100"/>
+    <rect x="31" y="7" width="2" height="3" fill="#543100"/>
+    <rect x="29" y="9" width="2" height="2" fill="#543100"/>
+    <rect x="29" y="13" width="2" height="2" fill="#543100"/>
+    <!-- Brick 2 -->
+    <rect x="40" y="0" width="20" height="20" fill="#111215"/>
+    <rect x="42" y="2" width="16" height="16" fill="#c85a32"/>
+    <rect x="42" y="2" width="16" height="2" fill="#e88358"/>
+    <rect x="42" y="9" width="16" height="2" fill="#702b16"/>
+    <rect x="49" y="2" width="2" height="7" fill="#702b16"/>
+    <!-- Question Block 2 (Popped Coin!) -->
+    <rect x="60" y="-4" width="20" height="20" fill="#111215"/>
+    <rect x="62" y="-2" width="16" height="16" fill="#f5b700"/>
+    <rect x="62" y="-2" width="16" height="2" fill="#ffe478"/>
+    <rect x="67" y="1" width="6" height="2" fill="#543100"/>
+    <rect x="71" y="3" width="2" height="3" fill="#543100"/>
+    <rect x="69" y="5" width="2" height="2" fill="#543100"/>
+    <rect x="69" y="9" width="2" height="2" fill="#543100"/>
+  </g>
+
+  <!-- Popping Spinning Gold Coins -->
+  <g transform="translate(152, 42)">
+    <rect x="2" y="0" width="8" height="16" fill="#111215"/>
+    <rect x="0" y="2" width="12" height="12" fill="#111215"/>
+    <rect x="2" y="2" width="8" height="12" fill="#f5b700"/>
+    <rect x="4" y="2" width="2" height="12" fill="#fff099"/>
+    <rect x="5" y="5" width="2" height="6" fill="#b87800"/>
+  </g>
+  <g transform="translate(112, 48)">
+    <rect x="2" y="0" width="8" height="16" fill="#111215"/>
+    <rect x="0" y="2" width="12" height="12" fill="#111215"/>
+    <rect x="2" y="2" width="8" height="12" fill="#f5b700"/>
+    <rect x="4" y="2" width="2" height="12" fill="#fff099"/>
+    <rect x="5" y="5" width="2" height="6" fill="#b87800"/>
+  </g>
+
+  <!-- Green Warp Pipe -->
+  <g transform="translate(242, 108)">
+    <rect x="0" y="0" width="44" height="16" fill="#111215"/>
+    <rect x="2" y="2" width="40" height="12" fill="#22c55e"/>
+    <rect x="6" y="2" width="8" height="12" fill="#86efac"/>
+    <rect x="34" y="2" width="8" height="12" fill="#15803d"/>
+    <rect x="4" y="16" width="36" height="32" fill="#111215"/>
+    <rect x="6" y="16" width="32" height="32" fill="#22c55e"/>
+    <rect x="10" y="16" width="8" height="32" fill="#86efac"/>
+    <rect x="30" y="16" width="8" height="32" fill="#15803d"/>
+  </g>
+
+  <!-- Hero Vox Sprite (Jumping Pose!) -->
+  <g transform="translate(136, 98)">
+    <!-- Outline -->
+    <rect x="4" y="0" width="16" height="4" fill="#ff3b5c"/>
+    <rect x="2" y="4" width="22" height="4" fill="#ff3b5c"/>
+    <!-- Face -->
+    <rect x="4" y="8" width="16" height="8" fill="#ffd2a6"/>
+    <rect x="14" y="10" width="2" height="4" fill="#111215"/>
+    <rect x="18" y="12" width="4" height="2" fill="#5c3520"/>
+    <!-- Tunic & Overalls -->
+    <rect x="2" y="16" width="20" height="10" fill="#2dd4bf"/>
+    <rect x="6" y="18" width="12" height="10" fill="#2563eb"/>
+    <rect x="8" y="20" width="2" height="2" fill="#f5b700"/>
+    <rect x="14" y="20" width="2" height="2" fill="#f5b700"/>
+    <!-- Boots -->
+    <rect x="0" y="28" width="8" height="6" fill="#b45309"/>
+    <rect x="16" y="24" width="8" height="6" fill="#b45309"/>
+  </g>
+
+  <!-- Enemy Slime/Critter -->
+  <g transform="translate(198, 134)">
+    <rect x="2" y="0" width="16" height="4" fill="#e11d48"/>
+    <rect x="0" y="4" width="20" height="12" fill="#f43f5e"/>
+    <rect x="4" y="6" width="4" height="4" fill="#ffffff"/>
+    <rect x="12" y="6" width="4" height="4" fill="#ffffff"/>
+    <rect x="6" y="8" width="2" height="2" fill="#111215"/>
+    <rect x="14" y="8" width="2" height="2" fill="#111215"/>
+    <rect x="2" y="16" width="6" height="6" fill="#111215"/>
+    <rect x="12" y="16" width="6" height="6" fill="#111215"/>
+  </g>
+
+  <!-- Turf & Checkerboard Brick Ground -->
+  <rect y="156" width="320" height="4" fill="#111215"/>
+  <rect y="160" width="320" height="6" fill="#2dd4bf"/>
+  <rect y="166" width="320" height="2" fill="#0f766e"/>
+  <rect y="168" width="320" height="32" fill="#2b1e28"/>
+  <g fill="#463140">
+    <rect x="2" y="170" width="28" height="12"/><rect x="34" y="170" width="28" height="12"/>
+    <rect x="66" y="170" width="28" height="12"/><rect x="98" y="170" width="28" height="12"/>
+    <rect x="130" y="170" width="28" height="12"/><rect x="162" y="170" width="28" height="12"/>
+    <rect x="194" y="170" width="28" height="12"/><rect x="226" y="170" width="28" height="12"/>
+    <rect x="258" y="170" width="28" height="12"/><rect x="290" y="170" width="28" height="12"/>
+    <rect x="18" y="186" width="28" height="12"/><rect x="50" y="186" width="28" height="12"/>
+    <rect x="82" y="186" width="28" height="12"/><rect x="114" y="186" width="28" height="12"/>
+    <rect x="146" y="186" width="28" height="12"/><rect x="178" y="186" width="28" height="12"/>
+    <rect x="210" y="186" width="28" height="12"/><rect x="242" y="186" width="28" height="12"/>
+    <rect x="274" y="186" width="28" height="12"/>
+  </g>
+
+  <!-- Cartridge Label Header Plate -->
+  <rect x="12" y="12" width="166" height="24" fill="#111215" opacity="0.88"/>
+  <rect x="12" y="12" width="4" height="24" fill="#f5b700"/>
+  <text x="22" y="24" fill="#f3f1ea" font-family="monospace" font-weight="900" font-size="11" letter-spacing="1">SUPER VOX BROS DX</text>
+  <text x="22" y="33" fill="#2dd4bf" font-family="monospace" font-weight="700" font-size="7" letter-spacing="1.5">8-BIT ACTION PLATFORMER</text>
+</svg>

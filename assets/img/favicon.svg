@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Super Famicom Dark Charcoal Rounded Cartridge Badge -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#22252C" stroke="#9FA6B3" stroke-width="3"/>
+  <!-- Inner Light Famicom Controller Plate -->
+  <rect x="8" y="16" width="48" height="32" rx="16" fill="#DCDFE4"/>
+  <!-- Cross D-Pad (Left) -->
+  <rect x="17" y="25" width="6" height="14" rx="1" fill="#22252C"/>
+  <rect x="13" y="29" width="14" height="6" rx="1" fill="#22252C"/>
+  <!-- 4 Xbox-Layout Face Buttons (Top Y Yellow, Left X Blue, Right B Red, Bottom A Green) -->
+  <circle cx="44" cy="24" r="3.6" fill="#F2B705"/>
+  <circle cx="38" cy="31" r="3.6" fill="#0078D7"/>
+  <circle cx="50" cy="31" r="3.6" fill="#E60012"/>
+  <circle cx="44" cy="38" r="3.6" fill="#107C10"/>
+  <!-- Top 4-Color Accent Dots -->
+  <rect x="14" y="8" width="9" height="3" rx="1.5" fill="#E60012"/>
+  <rect x="25" y="8" width="9" height="3" rx="1.5" fill="#F2B705"/>
+  <rect x="36" y="8" width="9" height="3" rx="1.5" fill="#009944"/>
+  <rect x="47" y="8" width="5" height="3" rx="1.5" fill="#005BAC"/>
+</svg>

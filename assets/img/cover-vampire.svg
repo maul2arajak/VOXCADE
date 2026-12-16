@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" shape-rendering="crispEdges">
+  <rect width="320" height="200" fill="#140B1C"/>
+  
+    <!-- Giant Crimson Blood Moon -->
+    <rect x="128" y="42" width="64" height="64" fill="#991B1B"/><rect x="136" y="36" width="48" height="76" fill="#B91C1C"/>
+    <!-- Hunter in Center + Orbiting Holy Bibles -->
+    <rect x="152" y="114" width="16" height="24" fill="#1E293B"/><rect x="150" y="108" width="20" height="6" fill="#78350F"/><rect x="154" y="114" width="12" height="8" fill="#FFD2A6"/>
+    <rect x="116" y="118" width="10" height="12" fill="#F2B705"/><rect x="194" y="118" width="10" height="12" fill="#F2B705"/>
+    <rect x="155" y="82" width="10" height="12" fill="#38BDF8"/><rect x="155" y="152" width="10" height="12" fill="#38BDF8"/>
+    <!-- Swarming Bats & Blue XP Gems -->
+    <g fill="#E60012">
+      <rect x="54" y="86" width="14" height="8"/><rect x="76" y="138" width="14" height="8"/><rect x="234" y="92" width="14" height="8"/><rect x="246" y="142" width="14" height="8"/><rect x="44" y="118" width="14" height="8"/>
+    </g>
+    <g fill="#38BDF8"><rect x="96" y="148" width="5" height="5"/><rect x="216" y="132" width="5" height="5"/><rect x="182" y="164" width="5" height="5"/></g>
+  
+  <rect x="12" y="12" width="198" height="24" fill="#12141A" opacity="0.92"/>
+  <rect x="12" y="12" width="4" height="24" fill="#E60012"/>
+  <text x="22" y="24" fill="#F4F5F7" font-family="monospace" font-weight="900" font-size="10.5" letter-spacing="0.8">CRIMSON MOON SURVIVORS</text>
+  <text x="22" y="33" fill="#E60012" font-family="monospace" font-weight="700" font-size="7" letter-spacing="1.2">GOTHIC HORDE SURVIVAL</text>
+</svg>

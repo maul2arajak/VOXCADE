@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 250">
+  <!-- Clean Super Famicom Light Gray Background -->
+  <rect width="460" height="250" fill="#ECEEF2"/>
+
+  <!-- 4-Color Nintendo Accent Corner Band (Inspired by Super Famicom Box Art) -->
+  <rect x="0" y="0" width="115" height="6" fill="#E60012"/>
+  <rect x="115" y="0" width="115" height="6" fill="#F2B705"/>
+  <rect x="230" y="0" width="115" height="6" fill="#009944"/>
+  <rect x="345" y="0" width="115" height="6" fill="#005BAC"/>
+
+  <!-- Cord Connecting Console Deck to Super Famicom Controller -->
+  <path d="M 195 148 C 235 148, 225 68, 310 68 L 310 88" fill="none" stroke="#22252C" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- LEFT: RETRO CONSOLE & PIXEL SCREEN -->
+  <g transform="translate(26, 32)">
+    <!-- Console Monitor Shell -->
+    <rect x="0" y="0" width="184" height="142" rx="12" fill="#D5D8DF" stroke="#9FA6B3" stroke-width="2"/>
+    <rect x="10" y="10" width="164" height="106" rx="6" fill="#22252C"/>
+    <!-- Game Screen Scene -->
+    <rect x="16" y="16" width="152" height="94" fill="#182238"/>
+    <!-- Clouds & Blocks -->
+    <rect x="30" y="34" width="24" height="6" fill="#3B4D75"/>
+    <rect x="66" y="54" width="14" height="14" fill="#C85A32"/>
+    <rect x="82" y="54" width="14" height="14" fill="#F2B705"/>
+    <rect x="98" y="54" width="14" height="14" fill="#C85A32"/>
+    <!-- Gold Coin -->
+    <rect x="86" y="36" width="6" height="11" rx="2" fill="#F2B705"/>
+    <!-- Little Pixel Hero -->
+    <rect x="46" y="74" width="12" height="4" fill="#E60012"/>
+    <rect x="46" y="78" width="12" height="6" fill="#FFD2A6"/>
+    <rect x="44" y="84" width="16" height="9" fill="#005BAC"/>
+    <!-- Green Warp Pipe -->
+    <rect x="132" y="74" width="24" height="7" fill="#009944"/>
+    <rect x="135" y="81" width="18" height="15" fill="#007A36"/>
+    <!-- Ground -->
+    <rect x="16" y="96" width="152" height="14" fill="#009944"/>
+    <rect x="16" y="100" width="152" height="10" fill="#2D232E"/>
+
+    <!-- Console Lower Deck Indicators (4 SFC Colors) -->
+    <circle cx="20" cy="128" r="4" fill="#E60012"/>
+    <circle cx="32" cy="128" r="4" fill="#F2B705"/>
+    <circle cx="44" cy="128" r="4" fill="#009944"/>
+    <circle cx="56" cy="128" r="4" fill="#005BAC"/>
+    <rect x="122" y="124" width="48" height="8" rx="4" fill="#9FA6B3"/>
+
+    <!-- Cartridge Base -->
+    <rect x="24" y="148" width="136" height="34" rx="6" fill="#DCDEE4" stroke="#005BAC" stroke-width="2.5"/>
+    <rect x="44" y="158" width="96" height="10" rx="5" fill="#ECEEF2" stroke="#E60012" stroke-width="2"/>
+  </g>
+
+  <!-- RIGHT: ICONIC SUPER FAMICOM CONTROLLER -->
+  <g transform="translate(222, 84)">
+    <!-- Shoulder Buttons L & R -->
+    <rect x="24" y="-6" width="44" height="12" rx="6" fill="#B5BAC4" stroke="#8E95A2" stroke-width="1.5"/>
+    <rect x="148" y="-6" width="44" height="12" rx="6" fill="#B5BAC4" stroke="#8E95A2" stroke-width="1.5"/>
+
+    <!-- Main Dog-Bone Molded Body -->
+    <rect x="8" y="2" width="200" height="96" rx="48" fill="#D5D8DF" stroke="#9FA6B3" stroke-width="2"/>
+    <circle cx="56" cy="52" r="48" fill="#D5D8DF"/>
+    <circle cx="160" cy="52" r="48" fill="#D5D8DF"/>
+    <path d="M 56 4 L 160 4 A 48 48 0 0 1 160 100 C 132 100, 128 84, 108 84 C 88 84, 84 100, 56 100 A 48 48 0 0 1 56 4 Z" fill="#D5D8DF" stroke="#9FA6B3" stroke-width="2"/>
+
+    <!-- Left Molded D-Pad Circle & Cross -->
+    <circle cx="54" cy="52" r="32" fill="#C9CDD6" stroke="#B2B7C2" stroke-width="1.5"/>
+    <rect x="46" y="30" width="16" height="44" rx="3" fill="#323640"/>
+    <rect x="32" y="44" width="44" height="16" rx="3" fill="#323640"/>
+    <circle cx="54" cy="52" r="4" fill="#252830"/>
+
+    <!-- Center 4-Dot Emblem + SELECT & START Angled Pills -->
+    <g transform="translate(95, 20)">
+      <ellipse cx="6" cy="6" rx="4" ry="2.6" transform="rotate(-20 6 6)" fill="#009944"/>
+      <ellipse cx="14" cy="3" rx="4" ry="2.6" transform="rotate(-20 14 3)" fill="#005BAC"/>
+      <ellipse cx="11" cy="11" rx="4" ry="2.6" transform="rotate(-20 11 11)" fill="#F2B705"/>
+      <ellipse cx="19" cy="8" rx="4" ry="2.6" transform="rotate(-20 19 8)" fill="#E60012"/>
+    </g>
+
+    <rect x="86" y="56" width="18" height="6" rx="3" transform="rotate(-28 95 59)" fill="#4B505C"/>
+    <rect x="108" y="56" width="18" height="6" rx="3" transform="rotate(-28 117 59)" fill="#4B505C"/>
+
+    <!-- Right Dark Gray Bezel Circle + Light Pill Slots + 4 Colored SFC Buttons -->
+    <circle cx="162" cy="52" r="38" fill="#6E737D" stroke="#595E68" stroke-width="1.5"/>
+
+    <!-- Two Tilted Light-Gray Pill Recesses (Authentic SFC Detail!) -->
+    <rect x="132" y="34" width="44" height="18" rx="9" transform="rotate(-36 154 43)" fill="#C9CDD6"/>
+    <rect x="148" y="50" width="44" height="18" rx="9" transform="rotate(-36 170 59)" fill="#C9CDD6"/>
+
+    <!-- Blue X (Top) -->
+    <circle cx="162" cy="31" r="8.5" fill="#005BAC" stroke="#003D75" stroke-width="1.5"/>
+    <!-- Green Y (Left) -->
+    <circle cx="141" cy="50" r="8.5" fill="#009944" stroke="#006B2F" stroke-width="1.5"/>
+    <!-- Red A (Right) -->
+    <circle cx="183" cy="52" r="8.5" fill="#E60012" stroke="#A5000D" stroke-width="1.5"/>
+    <!-- Yellow B (Bottom) -->
+    <circle cx="162" cy="71" r="8.5" fill="#F2B705" stroke="#B58600" stroke-width="1.5"/>
+  </g>
+</svg>

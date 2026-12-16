@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" shape-rendering="crispEdges">
+  <!-- OutRun Dusk Horizon -->
+  <rect width="320" height="84" fill="#141326"/>
+  <rect y="44" width="320" height="16" fill="#2a193d"/>
+  <rect y="60" width="320" height="14" fill="#4c1d4b"/>
+  <rect y="74" width="320" height="12" fill="#7c2d3e"/>
+
+  <!-- Segmented Pixel Sunset Sun -->
+  <g transform="translate(132, 34)">
+    <rect x="12" y="0" width="32" height="8" fill="#fde047"/>
+    <rect x="4" y="10" width="48" height="8" fill="#f5b700"/>
+    <rect x="0" y="20" width="56" height="8" fill="#f97316"/>
+    <rect x="0" y="30" width="56" height="6" fill="#ef4444"/>
+    <rect x="4" y="38" width="48" height="4" fill="#e11d48"/>
+  </g>
+
+  <!-- City Skyline Silhouette -->
+  <g fill="#11121d">
+    <rect x="18" y="62" width="22" height="24"/><rect x="44" y="52" width="18" height="34"/>
+    <rect x="66" y="68" width="26" height="18"/><rect x="224" y="56" width="20" height="30"/>
+    <rect x="248" y="48" width="24" height="38"/><rect x="276" y="64" width="24" height="22"/>
+  </g>
+
+  <!-- Ground & Road Verge -->
+  <rect y="86" width="320" height="114" fill="#162129"/>
+  <rect y="98" width="320" height="12" fill="#1c2a35"/>
+  <rect y="122" width="320" height="16" fill="#1c2a35"/>
+  <rect y="156" width="320" height="20" fill="#1c2a35"/>
+
+  <!-- Perspective Asphalt Highway (Stepped Pixel Rows) -->
+  <rect x="116" y="86" width="88" height="14" fill="#272a35"/>
+  <rect x="98" y="100" width="124" height="18" fill="#2d313e"/>
+  <rect x="76" y="118" width="168" height="22" fill="#272a35"/>
+  <rect x="50" y="140" width="220" height="28" fill="#2d313e"/>
+  <rect x="20" y="168" width="280" height="32" fill="#272a35"/>
+
+  <!-- Red & White Rumble Strips -->
+  <rect x="112" y="86" width="4" height="14" fill="#f43f5e"/><rect x="204" y="86" width="4" height="14" fill="#f43f5e"/>
+  <rect x="92" y="100" width="6" height="18" fill="#f3f1ea"/><rect x="222" y="100" width="6" height="18" fill="#f3f1ea"/>
+  <rect x="68" y="118" width="8" height="22" fill="#f43f5e"/><rect x="244" y="118" width="8" height="22" fill="#f43f5e"/>
+  <rect x="40" y="140" width="10" height="28" fill="#f3f1ea"/><rect x="270" y="140" width="10" height="28" fill="#f3f1ea"/>
+  <rect x="8" y="168" width="12" height="32" fill="#f43f5e"/><rect x="300" y="168" width="12" height="32" fill="#f43f5e"/>
+
+  <!-- Center Lane Dashes -->
+  <rect x="158" y="90" width="4" height="8" fill="#f5b700"/>
+  <rect x="157" y="112" width="6" height="14" fill="#f5b700"/>
+  <rect x="156" y="144" width="8" height="20" fill="#f5b700"/>
+
+  <!-- Rival Car Ahead -->
+  <g transform="translate(174, 106)">
+    <rect x="4" y="0" width="16" height="6" fill="#2dd4bf"/>
+    <rect x="0" y="6" width="24" height="10" fill="#0d9488"/>
+    <rect x="2" y="8" width="5" height="4" fill="#fef08a"/>
+    <rect x="17" y="8" width="5" height="4" fill="#fef08a"/>
+    <rect x="0" y="14" width="6" height="4" fill="#111215"/>
+    <rect x="18" y="14" width="6" height="4" fill="#111215"/>
+  </g>
+
+  <!-- Hero Turbo Sports Car (Rear Pixel Art View + Nitro Flames) -->
+  <g transform="translate(114, 146)">
+    <!-- Tire Skid Marks -->
+    <rect x="4" y="34" width="8" height="18" fill="#181a22"/>
+    <rect x="48" y="34" width="8" height="18" fill="#181a22"/>
+    <!-- Rear Spoiler & Roof -->
+    <rect x="10" y="0" width="40" height="6" fill="#cbd5e1"/>
+    <rect x="14" y="6" width="32" height="8" fill="#1e293b"/>
+    <rect x="4" y="12" width="52" height="4" fill="#e11d48"/>
+    <!-- Widebody Chassis -->
+    <rect x="2" y="16" width="56" height="14" fill="#f43f5e"/>
+    <!-- Taillights -->
+    <rect x="6" y="19" width="12" height="5" fill="#fef08a"/>
+    <rect x="42" y="19" width="12" height="5" fill="#fef08a"/>
+    <rect x="24" y="20" width="12" height="4" fill="#111215"/>
+    <!-- Fat Pixel Tires -->
+    <rect x="0" y="24" width="12" height="12" fill="#090b10"/>
+    <rect x="48" y="24" width="12" height="12" fill="#090b10"/>
+    <!-- Twin Nitro Exhaust Flames -->
+    <rect x="18" y="30" width="6" height="6" fill="#2dd4bf"/>
+    <rect x="36" y="30" width="6" height="6" fill="#2dd4bf"/>
+    <rect x="20" y="36" width="2" height="4" fill="#ffffff"/>
+    <rect x="38" y="36" width="2" height="4" fill="#ffffff"/>
+  </g>
+
+  <!-- Speedometer HUD -->
+  <rect x="222" y="14" width="86" height="20" fill="#141622"/>
+  <rect x="222" y="14" width="86" height="2" fill="#f5b700"/>
+  <text x="230" y="28" fill="#2dd4bf" font-family="monospace" font-weight="900" font-size="10">284 KM/H NITRO</text>
+
+  <!-- Cartridge Label Header Plate -->
+  <rect x="12" y="12" width="164" height="24" fill="#141622"/>
+  <rect x="12" y="12" width="4" height="24" fill="#f97316"/>
+  <text x="22" y="24" fill="#f3f1ea" font-family="monospace" font-weight="900" font-size="11" letter-spacing="1">TURBO PIXEL DRIFT</text>
+  <text x="22" y="33" fill="#f5b700" font-family="monospace" font-weight="700" font-size="7" letter-spacing="1.5">HIGHWAY ARCADE RACER</text>
+</svg>

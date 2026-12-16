@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <rect width="64" height="64" fill="#112217"/>
+  <rect x="4" y="4" width="56" height="56" fill="#193322"/>
+  <!-- Green Hood -->
+  <rect x="16" y="12" width="32" height="10" fill="#107C10"/>
+  <rect x="14" y="22" width="6" height="22" fill="#107C10"/>
+  <rect x="44" y="22" width="6" height="22" fill="#107C10"/>
+  <!-- Face -->
+  <rect x="20" y="22" width="24" height="20" fill="#FCE2B6"/>
+  <rect x="24" y="28" width="4" height="6" fill="#107C10"/>
+  <rect x="36" y="28" width="4" height="6" fill="#107C10"/>
+  <rect x="28" y="37" width="8" height="2" fill="#C27D56"/>
+  <!-- Tunic -->
+  <rect x="14" y="44" width="36" height="16" fill="#16A34A"/>
+  <rect x="28" y="44" width="8" height="16" fill="#F2B705"/>
+</svg>

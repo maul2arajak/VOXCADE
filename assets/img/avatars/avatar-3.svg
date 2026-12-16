@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <rect width="64" height="64" fill="#231D10"/>
+  <rect x="4" y="4" width="56" height="56" fill="#332A16"/>
+  <!-- Gold Crown & Hair -->
+  <rect x="18" y="10" width="4" height="6" fill="#F2B705"/>
+  <rect x="30" y="8" width="4" height="8" fill="#F2B705"/>
+  <rect x="42" y="10" width="4" height="6" fill="#F2B705"/>
+  <rect x="18" y="16" width="28" height="6" fill="#F2B705"/>
+  <rect x="16" y="22" width="32" height="6" fill="#3B2514"/>
+  <!-- Face & Shades -->
+  <rect x="18" y="26" width="28" height="18" fill="#F6C88F"/>
+  <rect x="20" y="29" width="11" height="6" fill="#111318"/>
+  <rect x="33" y="29" width="11" height="6" fill="#111318"/>
+  <rect x="31" y="30" width="2" height="2" fill="#111318"/>
+  <rect x="22" y="30" width="4" height="2" fill="#38BDF8"/>
+  <rect x="35" y="30" width="4" height="2" fill="#38BDF8"/>
+  <!-- Jacket -->
+  <rect x="14" y="44" width="36" height="16" fill="#F2B705"/>
+  <rect x="24" y="44" width="16" height="16" fill="#181A20"/>
+</svg>
